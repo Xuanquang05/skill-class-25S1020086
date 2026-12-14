@@ -18,7 +18,11 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_hoc_phi = 0
+    for l in lop:
+        so_da_dk = len(l["ds_sv"])
+        tong_hoc_phi += so_da_dk * HOC_PHI
+    return tong_hoc_phi
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
